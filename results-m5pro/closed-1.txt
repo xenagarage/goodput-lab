@@ -1,0 +1,9 @@
+
+closed loop, 1 worker(s): each waits for its answer before asking again
+  requests     68/68 ok over 30.3 s   throughput 2.24 req/s, 144 tok/s
+  TTFT         p50      79 ms   p90      83 ms   p99      87 ms
+  TPOT         p50     5.8 ms   p99     5.9 ms
+  end to end   mean   0.45 s   p50   0.44 s   p99   0.46 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 100% met, goodput 2.24 req/s
+
+wrote results-m5pro/closed-1.json

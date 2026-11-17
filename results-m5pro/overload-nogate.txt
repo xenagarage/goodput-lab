@@ -1,0 +1,9 @@
+
+open loop at 3.40 req/s (Poisson arrivals, timed from schedule)
+  requests     213/213 ok over 103.6 s   throughput 2.06 req/s, 132 tok/s
+  TTFT         p50   23567 ms   p90   41133 ms   p99   43744 ms
+  TPOT         p50     6.3 ms   p99     6.7 ms
+  end to end   mean  24.08 s   p50  23.97 s   p99  44.15 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 1% met, goodput 0.03 req/s
+
+wrote results-m5pro/overload-nogate.json

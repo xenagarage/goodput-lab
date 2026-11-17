@@ -1,0 +1,74 @@
+
+== offered 0.70 req/s for 60 s ==
+
+open loop at 0.70 req/s
+  requests     53/53 ok over 59.8 s   throughput 0.89 req/s, 57 tok/s
+  TTFT         p50     105 ms   p90     123 ms   p99     245 ms
+  TPOT         p50     6.7 ms   p99    16.8 ms
+  end to end   mean   0.61 s   p50   0.54 s   p99   1.19 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 100% met, goodput 0.89 req/s
+
+== offered 1.40 req/s for 60 s ==
+
+open loop at 1.40 req/s
+  requests     87/87 ok over 60.4 s   throughput 1.44 req/s, 92 tok/s
+  TTFT         p50     106 ms   p90     154 ms   p99     567 ms
+  TPOT         p50    10.4 ms   p99    15.3 ms
+  end to end   mean   0.74 s   p50   0.74 s   p99   1.35 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 100% met, goodput 1.44 req/s
+
+== offered 1.80 req/s for 60 s ==
+
+open loop at 1.80 req/s
+  requests     119/119 ok over 60.6 s   throughput 1.96 req/s, 126 tok/s
+  TTFT         p50     109 ms   p90     229 ms   p99     542 ms
+  TPOT         p50    10.9 ms   p99    14.9 ms
+  end to end   mean   0.80 s   p50   0.81 s   p99   1.30 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 100% met, goodput 1.96 req/s
+
+== offered 2.00 req/s for 60 s ==
+
+open loop at 2.00 req/s
+  requests     128/128 ok over 60.0 s   throughput 2.13 req/s, 137 tok/s
+  TTFT         p50     101 ms   p90     221 ms   p99     651 ms
+  TPOT         p50    10.4 ms   p99    15.0 ms
+  end to end   mean   0.78 s   p50   0.81 s   p99   1.36 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 100% met, goodput 2.13 req/s
+
+== offered 2.25 req/s for 60 s ==
+
+open loop at 2.25 req/s
+  requests     132/132 ok over 60.7 s   throughput 2.17 req/s, 139 tok/s
+  TTFT         p50     101 ms   p90     311 ms   p99     774 ms
+  TPOT         p50    11.6 ms   p99    15.0 ms
+  end to end   mean   0.84 s   p50   0.84 s   p99   1.58 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 100% met, goodput 2.17 req/s
+
+== offered 2.60 req/s for 60 s ==
+
+open loop at 2.60 req/s
+  requests     152/152 ok over 60.4 s   throughput 2.51 req/s, 161 tok/s
+  TTFT         p50     101 ms   p90     351 ms   p99     718 ms
+  TPOT         p50    11.6 ms   p99    15.6 ms
+  end to end   mean   0.85 s   p50   0.86 s   p99   1.35 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 100% met, goodput 2.51 req/s
+
+== offered 3.40 req/s for 60 s ==
+
+open loop at 3.40 req/s
+  requests     215/215 ok over 60.7 s   throughput 3.54 req/s, 227 tok/s
+  TTFT         p50    1384 ms   p90    3919 ms   p99    4668 ms
+  TPOT         p50    14.8 ms   p99    15.9 ms
+  end to end   mean   2.65 s   p50   2.33 s   p99   5.61 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 40% met, goodput 1.42 req/s
+
+ offered   rho   done/s   TTFT p50   TTFT p99   TPOT p50   SLO met   goodput
+   0.70    nan    0.89       105 ms      245 ms     6.7 ms     100%    0.89
+   1.40    nan    1.44       106 ms      567 ms    10.4 ms     100%    1.44
+   1.80    nan    1.96       109 ms      542 ms    10.9 ms     100%    1.96
+   2.00    nan    2.13       101 ms      651 ms    10.4 ms     100%    2.13
+   2.25    nan    2.17       101 ms      774 ms    11.6 ms     100%    2.17
+   2.60    nan    2.51       101 ms      718 ms    11.6 ms     100%    2.51
+   3.40    nan    3.54      1384 ms     4668 ms    14.8 ms      40%    1.42
+
+wrote results-m5pro/sweep-batch4.json

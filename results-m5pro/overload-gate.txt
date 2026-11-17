@@ -1,0 +1,10 @@
+
+open loop at 3.40 req/s (Poisson arrivals, timed from schedule)
+  requests     120/213 ok over 60.5 s   throughput 1.98 req/s, 127 tok/s
+  failed       93 (93 turned away at the door with 429)
+  TTFT         p50     705 ms   p90     999 ms   p99    1080 ms
+  TPOT         p50     6.3 ms   p99     6.7 ms
+  end to end   mean   1.06 s   p50   1.11 s   p99   1.48 s
+  SLO          TTFT <= 1000 ms and TPOT <= 50 ms: 51% met, goodput 1.78 req/s
+
+wrote results-m5pro/overload-gate.json

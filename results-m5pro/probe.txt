@@ -1,0 +1,11 @@
+warming up qwen3:1.7b ...
+  #0  TTFT     78 ms  TPOT   5.8 ms  64 tok  total 0.44 s
+  #1  TTFT     79 ms  TPOT   5.8 ms  64 tok  total 0.45 s
+  #2  TTFT     81 ms  TPOT   5.8 ms  64 tok  total 0.44 s
+  #3  TTFT     85 ms  TPOT   5.8 ms  64 tok  total 0.45 s
+  #4  TTFT     82 ms  TPOT   5.8 ms  64 tok  total 0.45 s
+  #5  TTFT     82 ms  TPOT   5.8 ms  64 tok  total 0.45 s
+
+service time S = 0.446 s  ->  one-at-a-time capacity 1/S = 2.24 req/s   (spread: CV 0.00)
+
+wrote results-m5pro/probe.json
