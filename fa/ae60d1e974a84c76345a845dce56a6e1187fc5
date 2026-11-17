@@ -1,0 +1,65 @@
+.gitignore
+  s_ab7dcb1d05b5f7::t_e58de16b307150 1-3
+CHALLENGES.md
+  s_ab7dcb1d05b5f7::t_acf55bb691f5df 1-27
+DEMO.md
+  s_ab7dcb1d05b5f7::t_968136b76c2311 1-46
+README.md
+  s_ab7dcb1d05b5f7::t_b992167bcca563 1-52
+goodput.py
+  s_ab7dcb1d05b5f7::t_8050658ee46259 1-436
+run-all.sh
+  s_ab7dcb1d05b5f7::t_085a5f26a05aea 1-29
+gate.py
+  s_ab7dcb1d05b5f7::t_c908977fba2add 1-107
+results-m5pro/closed-1.json
+  s_ab7dcb1d05b5f7::t_cb48731eaab233 1-844
+results-m5pro/closed-1.txt
+  s_ab7dcb1d05b5f7::t_5c80b3620055f2 1-9
+results-m5pro/closed-4.json
+  s_ab7dcb1d05b5f7::t_cbd6b4ffcfb270 1-844
+results-m5pro/closed-4.txt
+  s_ab7dcb1d05b5f7::t_8f1f0879d4159f 1-9
+results-m5pro/overload-gate.json
+  s_ab7dcb1d05b5f7::t_26d5c253504714 1-2307
+results-m5pro/overload-gate.txt
+  s_ab7dcb1d05b5f7::t_d2cd1baa71053b 1-10
+results-m5pro/overload-nogate.json
+  s_ab7dcb1d05b5f7::t_133d7ab242a106 1-2586
+results-m5pro/overload-nogate.txt
+  s_ab7dcb1d05b5f7::t_0b5004f327a7f7 1-9
+results-m5pro/probe-shared.json
+  s_ab7dcb1d05b5f7::t_7279141a30b0a4 1-85
+results-m5pro/probe-shared.txt
+  s_ab7dcb1d05b5f7::t_32227d38480386 1-11
+results-m5pro/probe.json
+  s_ab7dcb1d05b5f7::t_eb843d851bd1a2 1-85
+results-m5pro/probe.txt
+  s_ab7dcb1d05b5f7::t_621a01d3817f7c 1-11
+results-m5pro/sim.txt
+  s_ab7dcb1d05b5f7::t_44047ee5b59f5b 1-27
+results-m5pro/sweep-batch4.json
+  s_ab7dcb1d05b5f7::t_134cfbff43707e 1-10837
+results-m5pro/sweep-batch4.txt
+  s_ab7dcb1d05b5f7::t_a4216c772b749a 1-74
+results-m5pro/sweep-serial.json
+  s_ab7dcb1d05b5f7::t_0353333a998841 1-10837
+results-m5pro/sweep-serial.txt
+  s_ab7dcb1d05b5f7::t_e1a3cc7bcd3308 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "faae60d1e974a84c76345a845dce56a6e1187fc5",
+  "prompts": {},
+  "sessions": {
+    "s_ab7dcb1d05b5f7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5f7c2e8b-059e-4d84-b02c-b2d39bb3b8cb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "xenagarage <shnsenanur@gmail.com>"
+    }
+  }
+}
